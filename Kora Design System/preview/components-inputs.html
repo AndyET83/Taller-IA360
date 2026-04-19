@@ -1,0 +1,13 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css"><style>
+.input { width: 100%; box-sizing: border-box; padding: 12px 14px; background: rgba(255,255,255,0.04); border: 1px solid var(--border-2); border-radius: var(--r-md); color: var(--fg-1); font-family: var(--font-sans); font-size: 15px; outline: none; }
+.input:focus { border-color: var(--kora-blue-400); box-shadow: var(--ring-focus); }
+.input::placeholder { color: var(--fg-3); }
+.label-top { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-2); margin-bottom: 6px; display:block; }
+.field { margin-bottom: 12px; }
+.error { color: var(--kora-danger); font-size: 13px; margin-top: 4px; }
+.input-err { border-color: var(--kora-danger); }
+</style></head><body><div class="card">
+<div class="field"><label class="label-top">Email</label><input class="input" placeholder="you@studio.com" value="andy@kora.fm"></label></div>
+<div class="field"><label class="label-top">Search episodes</label><input class="input" placeholder="Type to search…"></div>
+<div class="field"><label class="label-top">Subscribe</label><input class="input input-err" placeholder="email" value="nope"><div class="error">Enter a valid email.</div></div>
+</div></body></html>

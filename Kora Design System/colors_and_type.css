@@ -1,0 +1,306 @@
+/* =========================================================
+   Kora Design System — Colors & Typography
+   ---------------------------------------------------------
+   Dark-first brand. Deep navy canvas, electric blue → cyan
+   signature gradient, warm tan accents from the "Andy"
+   portrait palette for human/podcast moments.
+   ========================================================= */
+
+/* Fonts — see /fonts folder. Inter as substitute for Kora's
+   geometric sans wordmark (flag: real wordmark font TBD). */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Raleway:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  /* -------------------------------------------------------
+     RAW PALETTE — Kora OS
+     ------------------------------------------------------- */
+  --kora-ink-900: #020E26;   /* deepest background, near-black navy */
+  --kora-ink-800: #041328;   /* page background */
+  --kora-ink-700: #081b38;   /* elevated surface 1 */
+  --kora-ink-600: #0f264d;   /* elevated surface 2 / card */
+  --kora-ink-500: #14325f;   /* hairline / divider on dark */
+
+  --kora-blue-600: #0554F2;  /* primary brand blue (deep) */
+  --kora-blue-500: #056CF2;  /* primary brand blue (core) */
+  --kora-blue-400: #0798F2;  /* sky blue */
+  --kora-cyan-400: #05F2F2;  /* electric cyan, gradient terminus */
+  --kora-cyan-300: #7EF7F7;  /* soft cyan for highlights */
+
+  /* Warm / human accents (from Andy palette) — used for podcast,
+     portraits, testimonial chrome. Never for primary CTAs. */
+  --kora-tan-400:  #D9A78B;
+  --kora-rust-600: #733A26;
+
+  /* Neutrals on dark */
+  --kora-white:    #FFFFFF;
+  --kora-fog-100:  #E8EEF7;  /* primary text on dark */
+  --kora-fog-200:  #B8C4D6;  /* secondary text on dark */
+  --kora-fog-300:  #7A8AA3;  /* tertiary text on dark */
+  --kora-fog-400:  #4A5A75;  /* quaternary / disabled */
+
+  /* Semantic */
+  --kora-success: #22D39A;
+  --kora-warn:    #F2B705;
+  --kora-danger:  #F24B4B;
+
+  /* -------------------------------------------------------
+     SEMANTIC TOKENS — dark (default)
+     ------------------------------------------------------- */
+  --bg-canvas:      var(--kora-ink-800);
+  --bg-deep:        var(--kora-ink-900);
+  --bg-surface-1:   var(--kora-ink-700);
+  --bg-surface-2:   var(--kora-ink-600);
+  --bg-elevated:    #112a55;
+
+  --fg-1:           var(--kora-fog-100);  /* primary text */
+  --fg-2:           var(--kora-fog-200);  /* secondary */
+  --fg-3:           var(--kora-fog-300);  /* tertiary / meta */
+  --fg-disabled:    var(--kora-fog-400);
+  --fg-on-brand:    #FFFFFF;
+
+  --accent:         var(--kora-blue-500);
+  --accent-hover:   var(--kora-blue-400);
+  --accent-press:   var(--kora-blue-600);
+
+  --border-1:       rgba(255,255,255,0.08);
+  --border-2:       rgba(255,255,255,0.14);
+  --border-strong:  rgba(255,255,255,0.24);
+  --border-brand:   rgba(5,108,242,0.55);
+
+  --ring-focus:     0 0 0 3px rgba(5,242,242,0.35);
+
+  /* -------------------------------------------------------
+     SIGNATURE GRADIENTS
+     These ARE the brand. Always diagonal, blue → cyan.
+     ------------------------------------------------------- */
+  --grad-k:         linear-gradient(135deg, #2A6BFF 0%, #0798F2 45%, #05F2F2 100%);
+  --grad-k-soft:    linear-gradient(135deg, #0554F2 0%, #0798F2 60%, #05F2F2 100%);
+  --grad-halo:      radial-gradient(ellipse 80% 60% at 30% 20%,
+                    rgba(7,152,242,0.35) 0%,
+                    rgba(5,84,242,0.12) 35%,
+                    rgba(2,14,38,0) 75%);
+  --grad-hero-bg:   radial-gradient(ellipse 120% 80% at 50% 0%,
+                    #0f264d 0%, #041328 55%, #020E26 100%);
+
+  /* -------------------------------------------------------
+     SHADOWS & ELEVATION
+     ------------------------------------------------------- */
+  --shadow-xs:     0 1px 2px rgba(0,0,0,0.4);
+  --shadow-sm:     0 2px 8px rgba(0,0,0,0.45);
+  --shadow-md:     0 12px 28px -8px rgba(0,0,0,0.55), 0 2px 6px rgba(0,0,0,0.35);
+  --shadow-lg:     0 28px 60px -20px rgba(0,0,0,0.65), 0 8px 20px rgba(0,0,0,0.35);
+  --shadow-glow:   0 0 0 1px rgba(5,242,242,0.25),
+                   0 0 28px rgba(7,152,242,0.35),
+                   0 0 72px rgba(5,108,242,0.25);
+  --shadow-inner:  inset 0 1px 0 rgba(255,255,255,0.06),
+                   inset 0 -1px 0 rgba(0,0,0,0.4);
+
+  /* -------------------------------------------------------
+     RADII
+     ------------------------------------------------------- */
+  --r-xs: 4px;
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 24px;
+  --r-2xl: 32px;
+  --r-pill: 999px;
+
+  /* -------------------------------------------------------
+     SPACING — 4px grid
+     ------------------------------------------------------- */
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* -------------------------------------------------------
+     TYPOGRAPHY — base
+     ------------------------------------------------------- */
+  /* Display: Raleway SemiBold (600) is the title default — confirmed by brand owner. */
+  --font-display: 'Raleway', 'Inter', system-ui, -apple-system, Segoe UI, sans-serif;
+  /* Body: Inter Regular (400) is the body default — confirmed by brand owner. */
+  --font-sans:    'Inter', system-ui, -apple-system, Segoe UI, sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --fs-12: 12px;
+  --fs-13: 13px;
+  --fs-14: 14px;
+  --fs-15: 15px;
+  --fs-16: 16px;
+  --fs-18: 18px;
+  --fs-20: 20px;
+  --fs-24: 24px;
+  --fs-28: 28px;
+  --fs-32: 32px;
+  --fs-40: 40px;
+  --fs-48: 48px;
+  --fs-64: 64px;
+  --fs-80: 80px;
+  --fs-112: 112px;
+
+  --lh-tight: 1.05;
+  --lh-snug:  1.2;
+  --lh-normal: 1.45;
+  --lh-relaxed: 1.6;
+
+  --tracking-tight: -0.02em;
+  --tracking-snug:  -0.01em;
+  --tracking-normal: 0;
+  --tracking-wide:  0.08em;
+  --tracking-eyebrow: 0.18em;
+
+  /* -------------------------------------------------------
+     MOTION
+     ------------------------------------------------------- */
+  --ease-out:     cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out:  cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring:  cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast:  140ms;
+  --dur-med:   240ms;
+  --dur-slow:  400ms;
+}
+
+/* =========================================================
+   SEMANTIC TYPE RAMP
+   Usage: <h1 class="k-display">, <p class="k-body">, etc.
+   Or apply via direct element selectors below.
+   ========================================================= */
+
+.k-display,
+.k-hero {
+  font-family: var(--font-display);
+  font-size: clamp(56px, 8vw, var(--fs-112));
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-tight);
+  font-weight: 600; /* Raleway SemiBold */
+  color: var(--fg-1);
+}
+
+.k-h1 {
+  font-family: var(--font-display);
+  font-size: var(--fs-64);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-tight);
+  font-weight: 600; /* Raleway SemiBold */
+  color: var(--fg-1);
+}
+
+.k-h2 {
+  font-family: var(--font-display);
+  font-size: var(--fs-48);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tracking-snug);
+  font-weight: 600;
+  color: var(--fg-1);
+}
+
+.k-h3 {
+  font-family: var(--font-display);
+  font-size: var(--fs-32);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tracking-snug);
+  font-weight: 600;
+  color: var(--fg-1);
+}
+
+.k-h4 {
+  font-family: var(--font-sans);
+  font-size: var(--fs-24);
+  line-height: var(--lh-snug);
+  font-weight: 600;
+  color: var(--fg-1);
+}
+
+.k-h5 {
+  font-family: var(--font-sans);
+  font-size: var(--fs-20);
+  line-height: 1.3;
+  font-weight: 600;
+  color: var(--fg-1);
+}
+
+.k-lead {
+  font-family: var(--font-sans);
+  font-size: var(--fs-20);
+  line-height: var(--lh-relaxed);
+  font-weight: 400;
+  color: var(--fg-2);
+}
+
+.k-body {
+  font-family: var(--font-sans);
+  font-size: var(--fs-16);
+  line-height: var(--lh-relaxed);
+  font-weight: 400; /* Inter Regular */
+  color: var(--fg-1);
+}
+
+.k-body-sm {
+  font-family: var(--font-sans);
+  font-size: var(--fs-14);
+  line-height: var(--lh-normal);
+  color: var(--fg-2);
+}
+
+.k-caption {
+  font-family: var(--font-sans);
+  font-size: var(--fs-13);
+  line-height: var(--lh-normal);
+  color: var(--fg-3);
+}
+
+.k-eyebrow {
+  font-family: var(--font-sans);
+  font-size: var(--fs-12);
+  font-weight: 600;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--kora-cyan-400);
+}
+
+.k-code {
+  font-family: var(--font-mono);
+  font-size: var(--fs-14);
+  background: rgba(255,255,255,0.06);
+  border: 1px solid var(--border-1);
+  padding: 2px 6px;
+  border-radius: var(--r-xs);
+  color: var(--kora-cyan-300);
+}
+
+/* Special: gradient text for hero moments.
+   Use sparingly — ONE emphasis per view. */
+.k-grad-text {
+  background: var(--grad-k);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+/* =========================================================
+   BASE ELEMENT DEFAULTS (opt-in via .k-prose)
+   ========================================================= */
+.k-prose {
+  color: var(--fg-1);
+  font-family: var(--font-sans);
+  font-size: var(--fs-16);
+  line-height: var(--lh-relaxed);
+}
+.k-prose h1 { font: 600 var(--fs-64)/var(--lh-tight) var(--font-display); letter-spacing: var(--tracking-tight); margin: 0 0 var(--space-4); }
+.k-prose h2 { font: 600 var(--fs-48)/var(--lh-snug) var(--font-display); letter-spacing: var(--tracking-snug); margin: var(--space-12) 0 var(--space-4); }
+.k-prose h3 { font: 600 var(--fs-32)/var(--lh-snug) var(--font-display); margin: var(--space-10) 0 var(--space-3); }
+.k-prose p  { margin: 0 0 var(--space-4); color: var(--fg-1); }
+.k-prose a  { color: var(--kora-cyan-400); text-decoration: none; border-bottom: 1px solid rgba(5,242,242,0.3); }
+.k-prose a:hover { border-bottom-color: var(--kora-cyan-400); }
+.k-prose code { font-family: var(--font-mono); font-size: 0.9em; background: rgba(255,255,255,0.06); padding: 2px 6px; border-radius: var(--r-xs); }

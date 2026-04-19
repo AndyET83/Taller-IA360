@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css"><style>
+.btn { font-family: var(--font-sans); font-weight: 600; font-size: 15px; border: none; cursor: pointer; transition: all 200ms var(--ease-out); display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border-radius: var(--r-md); }
+.btn-primary { background: var(--kora-blue-500); color: white; box-shadow: var(--shadow-inner), 0 4px 16px rgba(5,108,242,0.35); }
+.btn-primary:hover { background: var(--kora-blue-400); box-shadow: var(--shadow-inner), var(--shadow-glow); }
+.btn-ghost { background: rgba(255,255,255,0.06); color: var(--fg-1); border: 1px solid var(--border-2); }
+.btn-ghost:hover { background: rgba(255,255,255,0.1); }
+.btn-grad { background: var(--grad-k); color: #041328; box-shadow: var(--shadow-inner), var(--shadow-glow); }
+.btn-link { background: transparent; color: var(--kora-cyan-400); padding-left: 0; padding-right: 0; }
+.btn-disabled { background: rgba(255,255,255,0.06); color: var(--fg-disabled); cursor: not-allowed; }
+.row { gap: 10px; align-items: center; }
+</style></head><body><div class="card">
+<div class="row">
+  <button class="btn btn-primary">Start listening →</button>
+  <button class="btn btn-grad">Join Kora</button>
+  <button class="btn btn-ghost">Read notes</button>
+  <button class="btn btn-link">Learn more →</button>
+  <button class="btn btn-disabled">Unavailable</button>
+</div>
+</div></body></html>

@@ -1,0 +1,112 @@
+/* =========================================================
+   Immersive UI Design Theme
+   ========================================================= */
+
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@theme {
+  --font-sans: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  
+  --color-immersive-bg: #05070a;
+  --color-immersive-accent: #00f2ff;
+  --color-immersive-purple: #bc13fe;
+  --color-immersive-text-dim: #94a3b8;
+  
+  --radius-immersive-lg: 24px;
+  --radius-immersive-md: 12px;
+}
+
+:root {
+  --bg: #05070a;
+  --accent: #00f2ff;
+  --accent-glow: rgba(0, 242, 255, 0.4);
+  --purple: #bc13fe;
+  --text-main: #ffffff;
+  --text-dim: #94a3b8;
+  --glass: rgba(255, 255, 255, 0.03);
+  --glass-border: rgba(255, 255, 255, 0.1);
+
+  /* Animation */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+/* Atmospheric Background Elements */
+.ambient-glow-cyan {
+  position: fixed;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+  top: -200px;
+  right: -100px;
+  filter: blur(80px);
+  z-index: 0;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.ambient-glow-purple {
+  position: fixed;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(188, 19, 254, 0.2) 0%, transparent 70%);
+  bottom: -100px;
+  left: -100px;
+  filter: blur(80px);
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Theme Utilities */
+.immersive-glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+}
+
+.immersive-card {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-immersive-md);
+}
+
+.immersive-accent-btn {
+  background: var(--accent);
+  color: #000;
+  box-shadow: 0 0 20px var(--accent-glow);
+  transition: all 0.3s var(--ease-out);
+}
+
+.immersive-accent-btn:hover {
+  box-shadow: 0 0 35px var(--accent-glow);
+  transform: translateY(-2px);
+}
+
+.immersive-gradient-text {
+  background: linear-gradient(to right, #fff, var(--accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.immersive-bonus-box {
+  background: rgba(188, 19, 254, 0.1);
+  border: 1px dashed var(--purple);
+}
+
+.immersive-h1 {
+  font-size: 58px;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -2px;
+}

@@ -1,0 +1,22 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css"><style>
+.player { background: linear-gradient(180deg, #0f264d 0%, #081b38 100%); border: 1px solid var(--border-1); border-radius: 16px; padding: 14px; display: flex; align-items: center; gap: 14px; box-shadow: var(--shadow-md), var(--shadow-inner); }
+.art { width: 68px; height: 68px; border-radius: 10px; background-image: url('../assets/kora-k-mark.jpg'); background-size: cover; flex: 0 0 68px; box-shadow: var(--shadow-sm); }
+.meta-col { flex: 1; min-width: 0; }
+.ep { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--kora-cyan-400); }
+.ti { font-family: var(--font-sans); font-size: 15px; font-weight: 600; color: var(--fg-1); margin-top: 3px; }
+.bar { height: 3px; background: rgba(255,255,255,0.1); border-radius: 999px; margin-top: 10px; overflow: hidden; }
+.bar-fill { width: 38%; height: 100%; background: var(--grad-k); }
+.play-btn { width: 48px; height: 48px; border-radius: 50%; background: var(--grad-k); display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-glow); color: #041328; flex: 0 0 48px; }
+.times { font-family: var(--font-mono); font-size: 11px; color: var(--fg-3); display: flex; justify-content: space-between; margin-top: 4px; }
+</style></head><body><div class="card">
+<div class="player">
+  <div class="art"></div>
+  <div class="meta-col">
+    <div class="ep">Episode 042 · Now playing</div>
+    <div class="ti">How Andy sold his first company</div>
+    <div class="bar"><div class="bar-fill"></div></div>
+    <div class="times"><span>12:34</span><span>-20:18</span></div>
+  </div>
+  <div class="play-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></div>
+</div>
+</div></body></html>

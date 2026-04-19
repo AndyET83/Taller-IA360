@@ -1,0 +1,8 @@
+{
+  "name": "IA360 Workshop - Domina la IA",
+  "description": "Landing page for the IA360 Workshop in Cuenca, facilitated by Andy Estrada. Master AI from scratch in one day.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "AI-powered chatbot for workshop inquiries"
+  ]
+}

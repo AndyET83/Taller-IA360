@@ -1,0 +1,15 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css"><style>
+.btn { font-family: var(--font-sans); font-weight: 600; font-size: 14px; padding: 10px 18px; border-radius: 12px; border: none; color: white; background: var(--kora-blue-500); display: inline-flex; gap: 8px; align-items: center; transition: all 200ms var(--ease-out); }
+.state-row { display: flex; gap: 14px; align-items: center; padding: 6px 0; }
+.state-label { font-family: var(--font-mono); font-size: 11px; color: var(--fg-3); width: 76px; }
+.hover { background: var(--kora-blue-400); box-shadow: 0 0 0 1px rgba(5,242,242,0.2), 0 0 24px rgba(7,152,242,0.4); }
+.press { background: var(--kora-blue-600); transform: scale(0.97); }
+.focus { background: var(--kora-blue-500); box-shadow: var(--ring-focus); }
+.disabled { background: rgba(255,255,255,0.06); color: var(--fg-disabled); }
+</style></head><body><div class="card">
+<div class="state-row"><div class="state-label">default</div><button class="btn">Start listening</button></div>
+<div class="state-row"><div class="state-label">hover</div><button class="btn hover">Start listening</button></div>
+<div class="state-row"><div class="state-label">press</div><button class="btn press">Start listening</button></div>
+<div class="state-row"><div class="state-label">focus</div><button class="btn focus">Start listening</button></div>
+<div class="state-row"><div class="state-label">disabled</div><button class="btn disabled">Start listening</button></div>
+</div></body></html>

@@ -1,0 +1,14 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css"><style>
+.rad-row { display: flex; gap: 14px; align-items: flex-end; }
+.rad { width: 92px; height: 92px; background: linear-gradient(180deg, #102b55 0%, #0a1e3f 100%); border: 1px solid var(--border-1); box-shadow: inset 0 1px 0 rgba(255,255,255,0.06); display: flex; align-items: center; justify-content: center; }
+.rad span { font-family: var(--font-mono); font-size: 11px; color: var(--fg-2); }
+.rad-label { font-family: var(--font-mono); font-size: 10px; color: var(--fg-3); text-align: center; margin-top: 6px; }
+.item { display: flex; flex-direction: column; align-items: center; }
+</style></head><body><div class="card"><div class="rad-row">
+  <div class="item"><div class="rad" style="border-radius:4px"><span>4</span></div><div class="rad-label">xs</div></div>
+  <div class="item"><div class="rad" style="border-radius:8px"><span>8</span></div><div class="rad-label">sm</div></div>
+  <div class="item"><div class="rad" style="border-radius:12px"><span>12</span></div><div class="rad-label">md · btn</div></div>
+  <div class="item"><div class="rad" style="border-radius:16px"><span>16</span></div><div class="rad-label">lg · card</div></div>
+  <div class="item"><div class="rad" style="border-radius:24px"><span>24</span></div><div class="rad-label">xl</div></div>
+  <div class="item"><div class="rad" style="border-radius:999px"><span>pill</span></div><div class="rad-label">pill</div></div>
+</div></div></body></html>

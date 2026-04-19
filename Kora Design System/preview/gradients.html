@@ -1,0 +1,15 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css"><style>
+.grad-strip { flex: 1; height: 80px; border-radius: 12px; display: flex; align-items: flex-end; padding: 10px 14px; }
+.grad-strip .lbl { font-family: var(--font-mono); font-size: 11px; color: #041328; font-weight: 600; background: rgba(255,255,255,0.7); padding: 2px 6px; border-radius: 4px; }
+.halo { flex: 1; height: 80px; border-radius: 12px; background: #020E26; position: relative; overflow: hidden; }
+.halo::after { content: ""; position: absolute; inset: 0; background: var(--grad-halo); }
+.halo .lbl { position: absolute; bottom: 10px; left: 14px; font-family: var(--font-mono); font-size: 11px; color: #E8EEF7; z-index: 2; }
+</style></head><body><div class="card">
+<div class="row" style="margin-bottom: 10px">
+  <div class="grad-strip" style="background: var(--grad-k)"><div class="lbl">--grad-k · 135° · #2A6BFF → #0798F2 → #05F2F2</div></div>
+</div>
+<div class="row">
+  <div class="grad-strip" style="background: var(--grad-k-soft)"><div class="lbl">--grad-k-soft</div></div>
+  <div class="halo"><div class="lbl">--grad-halo</div></div>
+</div>
+</div></body></html>
